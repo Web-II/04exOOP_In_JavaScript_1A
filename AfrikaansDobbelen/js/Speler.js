@@ -1,8 +1,9 @@
 import Dobbelsteen from './Dobbelsteen.js';
+
 export default class Speler {
   #naam;
   #score;
-  #dobbelstenen = [];
+  #dobbelstenen;
   static aantalDobbelstenen = 5;
 
   constructor(naam) {
@@ -12,7 +13,6 @@ export default class Speler {
       this.#dobbelstenen.push(new Dobbelsteen());
     }
   }
-
   get naam() {
     return this.#naam;
   }
@@ -22,12 +22,11 @@ export default class Speler {
   get dobbelstenen() {
     return this.#dobbelstenen;
   }
-
   speel() {
     for (const dobbelsteen of this.#dobbelstenen) {
       dobbelsteen.rol();
-      if (dobbelsteen.aantalOgen === 1) this.#score += 100;
-      else if (dobbelsteen.aantalOgen === 5) this.#score += 50;
+      if (dobbelsteen.aantalOgen === 1) score += 100;
+      else if (dobbelsteen.aantalOgen === 5) score += 50;
     }
   }
 }

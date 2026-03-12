@@ -1,6 +1,7 @@
-import AfrikaansDobbelenComponent from './AfrikaansDobbelenComponent.js';
+import AfrikaansDobbelen from './AfrikaansDobbelenComponent.js';
+
 function init() {
-  new AfrikaansDobbelenComponent();
+  new AfrikaansDobbelen();
 }
 
 window.onload = init;
